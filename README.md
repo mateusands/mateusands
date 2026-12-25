@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://mateusands.github.io/">
-    <img src="./assets/banner.svg" alt="Mateus Andrade — Full-Stack Developer" width="100%" />
+    <img src="./assets/banner.svg" alt="Mateus Andrade — Automation & Data Analyst" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;TypeScript+%C2%B7+React+%C2%B7+Node.js;Express+%C2%B7+PostgreSQL" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=Automation+%26+Data+Analyst;n8n+%C2%B7+APIs+%C2%B7+webhooks;SQL+%C2%B7+Power+BI+%C2%B7+Python;From+manual+work+to+automation" alt="typing" />
 </p>
 
 <p align="center">
@@ -18,32 +18,67 @@
 
 ## `$ cat about.md`
 
-I'm a **full-stack developer** working with **TypeScript, React, Node.js, Express and PostgreSQL**.
+I'm an **automation and data analyst**. I turn manual processes into automations, integrations and dashboards with **n8n, APIs, SQL, Power BI, Python and AI**.
 
-Lately I've been focused on **AI-assisted software engineering**: using LLMs and coding agents across the development workflow, from design and implementation to code review, testing and refactoring.
+I started in customer service and quality (CX), so I look at the operational problem first and only then choose the tool. In my last job, as a developer, I:
+
+- replaced a spreadsheet-based process with a case tracking system with a full audit trail
+- built a visual no-code editor so the operations team could change its own workflows
+- put AI into production on a platform with about 30,000 customer conversations a month, with answers in under 4 seconds, 24/7
+
+The full cases are on [my portfolio](https://mateusands.github.io/), in English, Portuguese and Spanish.
 
 <br />
 
 ## `$ ls ~/stack`
 
+<sub>automation and data</sub>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Webhooks-000000?style=for-the-badge" alt="Webhooks" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power_BI-000000?style=for-the-badge" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-000000?style=for-the-badge" alt="Excel" />
+  <img src="https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge" alt="OpenAI" />
+</p>
+
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,react,nodejs,express,postgres,html,css&theme=dark&perline=9" alt="main stack" />
+    <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,postgres,redis&theme=dark&perline=9" alt="languages and databases" />
   </a>
+</p>
+
+<sub>operations and CX</sub>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Zendesk-000000?style=for-the-badge&logo=zendesk&logoColor=white" alt="Zendesk" />
+  <img src="https://img.shields.io/badge/Intercom-000000?style=for-the-badge&logo=intercom&logoColor=white" alt="Intercom" />
+  <img src="https://img.shields.io/badge/Chatwoot-000000?style=for-the-badge&logo=chatwoot&logoColor=white" alt="Chatwoot" />
+  <img src="https://img.shields.io/badge/Jira-000000?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
 </p>
 
 <sub>also using</sub>
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,cloudflare,githubactions,prometheus,grafana,redis,sqlite,go,rust,git,github,vscode&theme=dark&perline=15" alt="also using" />
+    <img src="https://skillicons.dev/icons?i=react,express,html,css,linux,bash,docker,nginx,cloudflare,githubactions,prometheus,grafana,sqlite,go,rust,git,github,vscode&theme=dark&perline=9" alt="also using" />
   </a>
   <br />
   <img src="https://img.shields.io/badge/Proxmox-000000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
   <img src="https://img.shields.io/badge/PM2-000000?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
   <img src="https://img.shields.io/badge/MariaDB-000000?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
-  <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
 </p>
+
+<br />
+
+## `$ ls ~/projects`
+
+- [**dados-publicos-brasil**](https://github.com/mateusands/dados-publicos-brasil): analysis of Brazilian public data with Python and pandas, starting with ENEM 2023 scores by school type, income and state
+- [**llm-cache-pg**](https://github.com/mateusands/llm-cache-pg): semantic cache for LLM calls on plain PostgreSQL + pgvector, so repeated questions don't cost a new model call
+- [**pdf-tool**](https://github.com/mateusands/pdf-tool): Python desktop app to split, merge, convert, compress and protect PDF files
 
 <br />
 
