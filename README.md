@@ -21,55 +21,46 @@
 <sub>development</sub>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" height="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="48" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" height="48" alt="Express" title="Express" />
 </p>
 
 <sub>automation and AI</sub>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Webhooks-000000?style=for-the-badge" alt="Webhooks" />
-  <img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge" alt="OpenAI" />
+  <img src="./assets/icons/n8n.svg" height="48" alt="n8n" title="n8n" />
+  <img src="./assets/icons/api.svg" height="48" alt="REST APIs" title="REST APIs" />
+  <img src="./assets/icons/webhooks.svg" height="48" alt="Webhooks" title="Webhooks" />
+  <img src="./assets/icons/openai.svg" height="48" alt="OpenAI" title="OpenAI" />
 </p>
 
 <sub>data</sub>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Power_BI-000000?style=for-the-badge" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-000000?style=for-the-badge" alt="Excel" />
-  <img src="https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="./assets/icons/sql.svg" height="48" alt="SQL" title="SQL" />
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=redis&theme=dark" height="48" alt="Redis" title="Redis" />
+  <img src="./assets/icons/powerbi.svg" height="48" alt="Power BI" title="Power BI" />
+  <img src="./assets/icons/excel.svg" height="48" alt="Excel" title="Excel" />
+  <img src="./assets/icons/pandas.svg" height="48" alt="pandas" title="pandas" />
 </p>
 
 <sub>infra</sub>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Proxmox-000000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
-  <img src="https://img.shields.io/badge/Nginx-000000?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Grafana-000000?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/PM2-000000?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2" />
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="48" alt="Docker" title="Docker" />
+  <img src="./assets/icons/proxmox.svg" height="48" alt="Proxmox" title="Proxmox" />
+  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" height="48" alt="Nginx" title="Nginx" />
+  <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" height="48" alt="Cloudflare" title="Cloudflare" />
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="48" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=grafana&theme=dark" height="48" alt="Grafana" title="Grafana" />
+  <img src="./assets/icons/pm2.svg" height="48" alt="PM2" title="PM2" />
 </p>
-
-<br />
-
-## `$ ls ~/projects`
-
-- [**llm-cache-pg**](https://github.com/mateusands/llm-cache-pg): semantic cache for LLM calls on plain PostgreSQL + pgvector, so repeated questions don't cost a new model call
-- [**Zugzwang**](https://github.com/mateusands/Zugzwang): full stack chess app in TypeScript, with its own minimax engine, a React client and game review powered by Stockfish
-- [**dados-publicos-brasil**](https://github.com/mateusands/dados-publicos-brasil): analysis of Brazilian public data with Python and pandas, starting with ENEM 2023 scores by school type, income and state
-- [**pdf-tool**](https://github.com/mateusands/pdf-tool): Python desktop app to split, merge, convert, compress and protect PDF files
 
 <br />
 
